@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<title>Contacto</title>
+</head>
+<body>
+	<header>
+		<!--Encabezado-->
+		<h1>Mi proyecto</h1>
+		<p>Página de contacto</p>
+	</header>
+
+	<main>
+	<!--Formulario de contacto-->
+	<form action="/enviar" method="post">
+
+		<!--Bloque: 1 datos de contacto-->
+		<fieldset>
+			<legend>Datos de contacto</legend>
+
+			<label for="nombre">Nombre:</label>
+			<input type="text" id="nombre" name="nombre" required>
+			<br>
+
+			<label for="correo">Correo electrónico:</label>
+			<input type="email" id="correo" name="correo" required>
+		</fieldset>
+
+		<!--Bloque: 2 detalles de la visita-->
+		<fieldset>
+			<legend>Detalles de la visita</legend>
+
+			<label for="fecha">Fecha de la visita:</label>
+			<input type="date" id="fecha" name="fecha">
+			<br>
+
+			<label for="acompanantes">Número de acompañantes:</label>
+			<input type="number" id="acompanantes" name="acompanantes" min="0" max="5">
+			<br>
+
+			<!--Preferencias de contacto-->
+			<p>Turno preferido:</p>
+			<input type="radio" id="turno-manana" name="turno" value="manana">
+			<label for="turno-manana">Mañana</label>
+			<input type="radio" id="turno-tarde" name="turno" value="tarde">
+			<label for="turno-tarde">Tarde</label>
+			<br>
+
+			<!--Ciclo de interés-->
+			<label for="ciclo">Ciclo de interés:</label>
+			<select id="ciclo" name="ciclo">
+			<option value="dam">DAM</option>
+			<option value="daw">DAW</option>
+			<option value="asir">ASIR</option>
+			</select>
+			<br>
+
+			<!--Mensaje del visitante-->
+			<label for="mensaje">Mensaje:</label>
+			<br>
+			<textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea>
+			<br>
+
+			<!--Aceptación de condiciones-->
+			<input type="checkbox" id="acepto" name="acepto" required>
+			<label for="acepto">Acepto las condiciones</label>
+		</fieldset>
+
+		<!--Botones de envío y borrado-->
+		<button type="submit">Enviar</button>
+		<button type="reset">Borrar</button>
+
+	</form>
+
+	<!--Video de presentación-->
+	<video controls>
+		<source src="Esto es Campus Córdoba | El mayor campus de FP de España.mp4" type="video/mp4">
+		Tu navegador no soporta el elemento de video.
+	</video>
+
+	</main>
+	<!--Pie de página-->
+	<footer>
+		<p>Mi proyecto - Todos los derechos reservados</p>
+	</footer>
+</body>
+</html>
